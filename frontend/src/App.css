@@ -1,0 +1,66 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b1220;
+  --card: #131c2f;
+  --border: #233149;
+  --text: #e8eef9;
+  --dim: #8b9bb6;
+  --accent: #4dd0a8;
+  --warn: #f5c451;
+  --danger: #ef5b6b;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.5 system-ui, -apple-system, sans-serif; }
+
+.container { max-width: 880px; margin: 0 auto; padding: 32px 20px 80px; }
+header h1 { font-size: 28px; margin: 0 0 4px; }
+header .dim { margin: 0 0 24px; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+.card h2 { margin: 0 0 14px; font-size: 16px; font-weight: 600; }
+
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.row.between { justify-content: space-between; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin-bottom: 14px; }
+.grid label { display: block; font-size: 12px; color: var(--dim); margin-bottom: 4px; }
+.grid > div > label { display: block; font-size: 12px; color: var(--dim); margin-bottom: 4px; }
+
+input, select {
+  width: 100%;
+  padding: 8px 10px;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font: inherit;
+}
+
+button {
+  padding: 8px 14px;
+  background: var(--accent);
+  color: #061322;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+button + button { background: #2c3a52; color: var(--text); }
+
+code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 12px; color: var(--dim); }
+.dim { color: var(--dim); font-size: 13px; }
+.err { color: var(--danger); font-size: 12px; word-break: break-word; }
+.ok { color: var(--accent); font-weight: 600; margin-left: 8px; }
+
+.hf { font-family: ui-monospace, monospace; font-weight: 700; font-size: 18px; }
+.hf-good { color: var(--accent); }
+.hf-warn { color: var(--warn); }
+.hf-bad { color: var(--danger); }
